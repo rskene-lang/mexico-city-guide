@@ -25,6 +25,11 @@
   .card h3{margin:0 0 2px;font-size:1.08rem}
   .tag{display:inline-block;font-size:.75rem;color:var(--accent2);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
   .card p{margin:6px 0 0;font-size:.95rem;color:var(--muted)}
+  .sub a,.prose a{color:var(--accent);font-weight:600}
+  .prose p{margin:0 0 12px;font-size:1rem;color:var(--ink)}
+  .prose p:last-child{margin-bottom:0}
+  .gallery{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-top:16px}
+  .gallery img{width:100%;height:320px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
   ul.tips{padding-left:20px}
   ul.tips li{margin-bottom:8px}
   footer{text-align:center;color:var(--muted);padding:24px;font-size:.9rem;border-top:1px solid var(--line)}
@@ -36,18 +41,24 @@
   <p>Subtitle or tagline goes here</p>
 </header>
 <nav>
-  <a href="#section1">Section 1</a><a href="#section2">Section 2</a><a href="#section3">Section 3</a><a href="#section4">Section 4</a><a href="#tips">Tips</a>
+  <a href="#teotihuacan">Teotihuacan</a><a href="#section2">Section 2</a><a href="#section3">Section 3</a><a href="#section4">Section 4</a><a href="#tips">Tips</a>
 </nav>
 <main>
 
-<section id="section1">
-  <h2>Section 1 heading</h2>
-  <p class="sub">Short description of this section.</p>
-  <div class="grid">
-    <div class="card"><span class="tag">Category</span><h3>Item name</h3><p>Description goes here.</p></div>
-    <div class="card"><span class="tag">Category</span><h3>Item name</h3><p>Description goes here.</p></div>
-    <div class="card"><span class="tag">Category</span><h3>Item name</h3><p>Description goes here.</p></div>
-    <div class="card"><span class="tag">Category</span><h3>Item name</h3><p>Description goes here.</p></div>
+<section id="teotihuacan">
+  <h2>Teotihuacan Pyramids</h2>
+  <p class="sub">Our tour: <a href="https://www.tripadvisor.com/AttractionProductReview-g150800-d18925149-Teotihuacan_pyramids_morning_or_afternoon_without_tourist_traps-Mexico_City_Centra.html" target="_blank" rel="noopener">Teotihuacan pyramids morning or afternoon without tourist traps</a></p>
+  <div class="card prose">
+    <p>We did a Tripadvisor tour that picked us up at 7:30am and got us back to the city by around 2pm. Other tours include a hot air balloon ride, or a stop at a restaurant near the site. I'd recommend this tour for focusing on the pyramids.</p>
+    <p>Our guide was extremely knowledgeable and passionate, and shared so much interesting information about the history of the pyramids and the civilizations that inhabited them.</p>
+  </div>
+  <div class="gallery">
+    <img src="images/teotihuacan-1.jpg" alt="View from the top of a pyramid over the Avenue of the Dead, with the Pyramid of the Sun in the distance" loading="lazy">
+    <img src="images/teotihuacan-2.jpg" alt="The Pyramid of the Sun under a blue, cloudy sky" loading="lazy">
+    <img src="images/teotihuacan-3.jpg" alt="Carved stone pillars and a red painted beam at a Teotihuacan palace" loading="lazy">
+    <img src="images/teotihuacan-4.jpg" alt="Red mural with feathered headdress designs on a Teotihuacan wall" loading="lazy">
+    <img src="images/teotihuacan-5.jpg" alt="Carved and painted relief figures on an interior wall" loading="lazy">
+    <img src="images/teotihuacan-6.jpg" alt="Looking out over the pyramid complex from the top of a pyramid" loading="lazy">
   </div>
 </section>
 
